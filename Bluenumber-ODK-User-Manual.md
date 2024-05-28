@@ -17,5 +17,5 @@ Navigate to the ODK application by clicking on the above link and the user will 
 5)Once you have provided your email and password, click on the "Login" button to access the application.
 If you are new to this application and wish to register, click on "Sign Up" to create your account in the ODK application.
 
-![](![image](https://github.com/murali-bluenumber/temp-documentation/assets/41612888/f13df8d4-4ad0-479b-b3e5-abe711cb1c5d))
+![](https://github.com/murali-bluenumber/temp-documentation/blob/master/wiki_images/1.jpg)
 
