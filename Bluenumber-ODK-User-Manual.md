@@ -1,11 +1,11 @@
-1.0 Introduction to ODK:
+**1.0 Introduction to ODK:**
 
 ***
 
 ODK (Open Data Kit) is a suite of tools that allows for the development of mobile data collection solutions. It enables users to create forms, collect data on mobile devices, and aggregate and analyze the collected information. ODK is widely used in research, humanitarian aid, and various data collection initiatives worldwide.
 
 
-2.0 Login
+**2.0 Login**
 
 ***
 
@@ -14,7 +14,7 @@ The user always need to login to authenticate themselves and access creating tem
 URL: https://odksurveydesign.bluenumber.com/
 Navigate to the ODK application by clicking on the above link and the user will get a landing page to register or log into the application.
 
-Steps:
+**Steps:**
 
 ***
 
@@ -28,7 +28,7 @@ Steps:
 
 5)Once you have provided your email and password, click on the "Login" button to access the application.
 
-If you are new to this application and wish to register, click on "Sign Up" to create your account in the ODK application.
+6)If you are new to this application and wish to register, click on "Sign Up" to create your account in the ODK application.
 
 ![](https://github.com/murali-bluenumber/temp-documentation/blob/master/wiki_images/1.jpg)
 
