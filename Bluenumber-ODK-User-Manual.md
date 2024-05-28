@@ -32,3 +32,14 @@ Navigate to the ODK application by clicking on the above link and the user will 
 
 ![](https://github.com/murali-bluenumber/temp-documentation/blob/master/wiki_images/1.jpg)
 
+
+**Steps to create new account:**
+
+1)Please input your name here.
+
+2)Enter a valid email address.
+
+3)Click on the "Sign Up" button and you will be prompted to verify your email.
+
+4)Click on the "Login" button to return to the login page.
+
