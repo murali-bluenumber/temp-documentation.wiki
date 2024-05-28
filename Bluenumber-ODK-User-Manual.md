@@ -35,6 +35,8 @@ Navigate to the ODK application by clicking on the above link and the user will 
 
 **Steps to create new account:**
 
+***
+
 1)Please input your name here.
 
 2)Enter a valid email address.
